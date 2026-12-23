@@ -1,42 +1,43 @@
-# 💻 Object-Oriented Programming (OOP) in Python
+# Python OOP & Git Learning Sandbox
 
-A comprehensive collection of Object-Oriented Programming principles implemented in Python. This repository serves as a foundational reference for building modular, scalable, and production-ready software architectures.
+Compact practice repository exploring **Python Object-Oriented Programming (OOP)** concepts and basic **Git workflows**.
 
-## 🚀 Overview
-Mastering OOP is critical for writing clean, reusable code—especially when structuring complex Data Science pipelines, building custom AI/ML models, or developing data processing modules. This repository breaks down core OOP concepts into practical, easy-to-understand Python scripts.
+## Overview
 
-## 📚 Core Concepts Covered
-* **Classes & Objects:** Creating blueprints and instantiating objects.
-* **Encapsulation:** Data hiding, access modifiers (public, private, protected), and property decorators (Getters/Setters).
-* **Inheritance:** Single, multiple, and multi-level inheritance to promote code reuse and modularity.
-* **Polymorphism:** Method overriding, method overloading, and dynamic behavior scaling.
-* **Abstraction:** Utilizing Abstract Base Classes (`abc` module) to enforce strict design patterns.
-* **Dunder/Magic Methods:** Customizing built-in Python behaviors (e.g., `__init__`, `__str__`, `__len__`).
+Contains a menu-driven interactive CLI class (`chater` in `oops_proj.py`) demonstrating encapsulation of user state across sign-up, sign-in, posting, and messaging flows, alongside general OOP practice scripts (`oops.py`, `rough.py`).
 
-## 📂 Project Structure
+## Program Flow (`oops_proj.py`)
 
 ```text
-├── encapsulation/      # Scripts demonstrating data privacy and property decorators
-├── inheritance/        # Examples of single, multiple, and hierarchical inheritance
-├── polymorphism/       # Method overriding and operator overloading examples
-├── abstraction/        # Abstract Base Classes implementations
-├── classes_objects/    # Foundational class creation and instantiation
-└── README.md           # Project documentation
+chater()
+ └── menu()
+      ├── 1 -> signup()    (stores username & password on instance)
+      ├── 2 -> signin()    (verifies credentials, flips loggedin = True)
+      ├── 3 -> my_post()   (requires login)
+      ├── 4 -> my_msg()    (prompts receiver & message when logged in)
+      └── 5 -> exit()
 ```
 
-## ⚙️ Setup and Usage
+> **Note:** In `oops_proj.py`, `counting += 1` inside `__init__` references a local variable instead of the class attribute `chater.counting += 1`, and `self.loggedin` starts as `"false"` (string) rather than boolean `False`. Fixing those is a quick follow-up improvement.
 
-1. **Clone the repository:**
+## Repository Structure
+
+```text
+oops/
+├── oops_proj.py    # Interactive CLI chat menu class (chater)
+├── oops.py         # Core OOP practice exercises
+├── rough.py        # Scratchpad experiments
+├── .gitignore
+└── README.md
+```
+
+## How to Run
+
 ```bash
-   git clone [https://github.com/Sunny-Kumar-1/oops.git](https://github.com/Sunny-Kumar-1/oops.git)
-   cd oops
-   ```
+git clone https://github.com/Sunny-Kumar-1/oops.git
+cd oops
+python oops_proj.py
+```
 
-2. **Run the examples:**
-   Navigate into any conceptual directory and execute the Python scripts directly to see the outputs.
-```bash
-   python classes_objects/basic_class.py
-   ```
-
-## 🧠 Learning Objective
-This project is part of a structured learning path to bridge the gap between theoretical computer science fundamentals and applied Python programming, with the ultimate goal of writing highly optimized code for enterprise-level Machine Learning environments.
+---
+<sub>Built by [Sunny Kumar](https://github.com/Sunny-Kumar-1) · Portfolio: [sunny-kumar-1.github.io](https://sunny-kumar-1.github.io)</sub>
